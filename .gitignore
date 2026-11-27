@@ -1,0 +1,33 @@
+# catture e log scaricati dalla TV: traffico personale
+pc/captures/
+pc/logs/
+# compilati
+*.apk
+*.aab
+__pycache__/
+*.pyc
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+android/.idea/
+.idea/
+# chiavi
+*.jks
+*.keystore
+# ambiente Python
+.venv/
+venv/
+# programma PC: configurazione (contiene le chiavi API), dati scaricati, sessioni
+pc/config.json
+pc/trusted.json
+pc/data/
+pc/tools/platform-tools/
+pc/tools/scrcpy/
+pc/sessions/
+pc/dist/
+pc/build/
+pc/logs/
+*.log

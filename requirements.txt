@@ -1,0 +1,6 @@
+# TVSnex (programma PC) - dipendenze Python.   pip install -r requirements.txt
+# Python 3.9 o successivo. La riga di comando (pc/tvsnex.py) usa solo la libreria standard.
+
+# Interfaccia grafica (python pc/gui.py)
+customtkinter>=5.2,<6
+pillow>=10
